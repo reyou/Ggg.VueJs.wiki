@@ -15,3 +15,19 @@ Commands:
 
 ```
 ***
+```
+Usage: vue-init <template-name> [project-name]
+
+Options:
+  -c, --clone  use git clone
+  --offline    use cached template
+  -h, --help   output usage information
+  Examples:
+
+    # create a new project with an official template
+    $ vue init webpack my-project
+
+    # create a new project straight from a github template
+    $ vue init username/repo my-project
+```
+***
