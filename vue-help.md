@@ -1,4 +1,5 @@
 ***
+### vue 
 ```
 Usage: vue <command> [options]
 
@@ -15,6 +16,7 @@ Commands:
 
 ```
 ***
+### vue-init
 ```
 Usage: vue-init <template-name> [project-name]
 
