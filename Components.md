@@ -22,8 +22,4 @@ export default {
 </style>
 
 ```
-***
-### Sample 2
-* https://github.com/reyou/Ggg.VueJs/blob/master/apps/apps-youtube.com/z6hQqgvGI4Y/vueapp/src/components/Test.vue
-* https://github.com/reyou/Ggg.VueJs/blob/master/apps/apps-youtube.com/z6hQqgvGI4Y/vueapp/src/components/Users.vue
-***
+ 
